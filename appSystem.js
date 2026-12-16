@@ -14,11 +14,11 @@ app.use(express.static(path.join(__dirname, "styles"))); // To use the CSS file 
 app.set("view engine", "ejs");
 app.set("views", path.resolve(__dirname, "templates"));
 
-// /*
+/*
 require("dotenv").config({
     path: path.resolve(__dirname, "credentialsDontPost/.env"),
 });
-// */
+*/
 
 
 // Routing using express.Router(), as seen in ./routes
