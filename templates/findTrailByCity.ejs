@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Find a Trail by City!</title>
+        <meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Basic&family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+        <link rel="styleSheet" href="style.css" type="text/css">
+    </head>
+
+    <body>
+        <h1>Trail Finder</h1>
+        <h2>Enter Information Below to Find Your Trail!</h2>
+        <form method="post" action="/find-trail/city">
+            <label>
+                City Name:
+                <input name="cityName" id="cityName" required>
+            </label>
+
+            <label>
+                State Abbreviation:
+                <input name="stateAbbrev" id="stateAbbrev" maxlength="2" required>
+            </label>
+
+            <button>Get a Trail!</button>
+            <button type="reset">Reset</button>
+        </form><hr>
+
+        <strong>
+            <a href="/">Home</a>
+        </strong>
+    </body>
+</html>

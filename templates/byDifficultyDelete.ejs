@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Find a Trail by City!</title>
+        <meta charset="utf-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Basic&family=Passion+One:wght@400;700;900&display=swap" rel="stylesheet">
+        <link rel="styleSheet" href="style.css" type="text/css">
+    </head>
+
+    <body>
+        <h1>Trail Finder</h1>
+        <h2>Enter Information Below to Delete from Your Collection.</h2>
+        <form method="post" action="/delete/by-difficulty">
+            <label>
+                Difficulty to Delete:
+                <select name="difficulty">
+                    <option value="Beginner">Beginner</option>
+                    <option value="Intermediate">Intermediate</option>
+                    <option value="Advanced">Advanced</option>
+                </select>
+            </label>
+            <button>Delete Trails!</button>
+        </form><hr>
+
+        <strong>
+            <a href="/">Home</a>
+        </strong>
+    </body>
+</html>

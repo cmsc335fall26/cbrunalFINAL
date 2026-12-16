@@ -1,0 +1,18 @@
+html {
+    font: 100 16px sans-serif
+}
+
+body {
+    background-color: beige;
+}
+
+label {
+    display: block;
+    margin-bottom: 1rem;
+}
+
+h1, h2 {
+    font-family: "Passion One", sans-serif;
+    font-weight: 400;
+    color: maroon;
+}
