@@ -10,4 +10,4 @@
 
 **Contact Email:** cbrunal@terpmail.umd.edu
 
-**Deployed App Link:** GET A LINK HERE ALSOOOOOOOOOOOOOOO
+**Deployed App Link:** https://bike-trail-helper.onrender.com/
